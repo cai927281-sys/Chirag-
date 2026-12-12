@@ -1,0 +1,60 @@
+/*
+ * PROJECT: CHIRAG
+ * OWNER: Shiv Kumar
+ * COPYRIGHT © 2026 Shiv Kumar. All Rights Reserved.
+ */
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0; min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #e4f5ff, #fff, #e7f4e8);
+  color: #202124; text-align: center;
+}
+header { padding: 65px 15px 35px; }
+.logo { margin: 0; font-size: clamp(48px, 12vw, 76px); font-weight: 800; letter-spacing: 5px; }
+.logo span:nth-child(1) { color: #159be8; }
+.logo span:nth-child(2) { color: #21a366; }
+.logo span:nth-child(3) { color: #f5a623; }
+.logo span:nth-child(4) { color: #e53935; }
+.logo span:nth-child(5) { color: #8e44ad; }
+.logo span:nth-child(6) { color: #16a6a1; }
+header p { font-size: 16px; color: #555; }
+main { width: 100%; max-width: 750px; margin: auto; padding: 15px; }
+#searchForm {
+  display: flex; gap: 8px; padding: 8px; background: white;
+  border: 1px solid #dadce0; border-radius: 35px;
+  box-shadow: 0 3px 12px #00000012;
+}
+#searchBox { flex: 1; min-width: 0; padding: 14px; border: none; outline: none; font-size: 16px; background: transparent; }
+#searchForm button, .ai-button, .menu-button {
+  border: none; border-radius: 25px; padding: 12px 20px; font-size: 15px; cursor: pointer;
+}
+#searchForm button, .ai-button { background: #1769e0; color: white; }
+.actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 25px 0; }
+.ai-button { font-weight: bold; }
+.menu-button { background: white; color: #202124; border: 1px solid #dadce0; }
+#menu { text-align: left; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 3px 15px #00000012; }
+#menu h2 { text-align: center; }
+#menu li { padding: 11px 8px; border-bottom: 1px solid #eee; cursor: pointer; }
+#menu li:hover { background: #edf5ff; color: #1769e0; }
+#chiragOutput {
+  max-width: 680px; margin: 20px auto; padding: 18px;
+  border: 1px solid #e0e0e0; border-radius: 12px; background: white;
+  text-align: left; overflow-wrap: anywhere;
+}
+.output-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.output-heading h3 { margin: 0; }
+.output-heading button { border: 0; background: #f1f3f4; padding: 6px 10px; border-radius: 6px; }
+#chiragOutput input, #chiragOutput textarea {
+  width: 100%; max-width: 100%; padding: 10px; margin: 8px 0;
+  border: 1px solid #ccc; border-radius: 8px; font: inherit;
+}
+#chiragOutput button { cursor: pointer; padding: 9px 14px; border: 0; border-radius: 8px; }
+footer { margin-top: 55px; padding: 25px 12px; background: #eaf1f8; color: #555; font-size: 13px; }
+button:hover { opacity: .85; }
+@media (max-width: 480px) {
+  header { padding-top: 45px; }
+  #searchForm button { padding: 12px 14px; }
+  #searchBox { font-size: 14px; }
+  #menu { padding: 12px; }
+}
