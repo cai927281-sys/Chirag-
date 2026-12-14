@@ -107,7 +107,7 @@ function openAI() {
 }
 
 function runAI() {
-  const promptInput = document.getElementById("aiPrompt");
+  const promptInput = docum
   const reply = document.getElementById("aiReply");
   if (!promptInput || !reply) return;
 
